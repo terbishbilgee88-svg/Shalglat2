@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <title>Login – Exam System</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+
+   
+
+    
+
+      <div class="login-box">
+    <h2>Онлайн Шалгалтын Систем</h2>
+
+    <select id="role">
+        <option value="student">Сурагч</option>
+        <option value="admin">Багш</option>
+    </select>
+
+    <input id="username" placeholder="Нэр">
+    <input id="password" placeholder="Нууц үг" type="password">
+    <button onclick="login()">Нэвтрэх</button>
+
+    <hr>
+
+    <h3>Сурагч шинэ бүртгэл</h3>
+    <input id="regName" placeholder="Шинэ нэр">
+    <input id="regPass" placeholder="Нууц үг" type="password">
+    <button onclick="registerStudent()">Бүртгүүлэх</button>
+</div>
+
+
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
